@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/sound_toggles.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/sound_button.gd" id="btn"]
+
+[node name="SoundToggles" type="VBoxContainer"]
+script = ExtResource("1")
+
+[node name="MusicButton" type="Button" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(176, 32)
+layout_mode = 2
+text = "Música: sí"
+script = ExtResource("btn")
+
+[node name="SfxButton" type="Button" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(176, 32)
+layout_mode = 2
+text = "Sonidos: sí"
+script = ExtResource("btn")

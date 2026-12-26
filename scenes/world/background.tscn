@@ -1,0 +1,51 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/background.gd" id="1_background"]
+[ext_resource type="Script" path="res://scripts/world/scrolling_layer.gd" id="2_layer"]
+[ext_resource type="Resource" path="res://data/game_config.tres" id="3_config"]
+[ext_resource type="Texture2D" path="res://assets/sprites/sky.png" id="tex_sky"]
+[ext_resource type="Texture2D" path="res://assets/sprites/city_far.png" id="tex_city_far"]
+[ext_resource type="Texture2D" path="res://assets/sprites/city_near.png" id="tex_city_near"]
+[ext_resource type="Texture2D" path="res://assets/sprites/ground.png" id="tex_ground"]
+
+[node name="Background" type="Node2D"]
+script = ExtResource("1_background")
+config = ExtResource("3_config")
+
+[node name="Sky" type="Sprite2D" parent="."]
+texture_repeat = 2
+position = Vector2(-8, 0)
+texture = ExtResource("tex_sky")
+centered = false
+region_enabled = true
+region_rect = Rect2(-8, 0, 304, 448)
+script = ExtResource("2_layer")
+
+[node name="FarCity" type="Sprite2D" parent="."]
+texture_repeat = 2
+position = Vector2(-8, 0)
+texture = ExtResource("tex_city_far")
+centered = false
+region_enabled = true
+region_rect = Rect2(-8, 0, 304, 190)
+script = ExtResource("2_layer")
+speed = 8.0
+
+[node name="NearCity" type="Sprite2D" parent="."]
+texture_repeat = 2
+position = Vector2(-8, 0)
+texture = ExtResource("tex_city_near")
+centered = false
+region_enabled = true
+region_rect = Rect2(-8, 0, 304, 130)
+script = ExtResource("2_layer")
+speed = 22.0
+
+[node name="Ground" type="Sprite2D" parent="."]
+texture_repeat = 2
+position = Vector2(-8, 0)
+texture = ExtResource("tex_ground")
+centered = false
+region_enabled = true
+region_rect = Rect2(-8, 0, 304, 64)
+script = ExtResource("2_layer")

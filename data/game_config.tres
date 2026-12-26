@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="GameConfig" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/game_config.gd" id="1_config"]
+[ext_resource type="Script" path="res://scripts/data/medal_data.gd" id="2_medal"]
+[ext_resource type="Texture2D" path="res://assets/sprites/medals.png" id="3_icons"]
+
+[sub_resource type="AtlasTexture" id="icon_0"]
+atlas = ExtResource("3_icons")
+region = Rect2(0, 0, 24, 28)
+
+[sub_resource type="Resource" id="medal_0"]
+script = ExtResource("2_medal")
+display_name = "Bronce"
+points = 10
+icon = SubResource("icon_0")
+
+[sub_resource type="AtlasTexture" id="icon_1"]
+atlas = ExtResource("3_icons")
+region = Rect2(24, 0, 24, 28)
+
+[sub_resource type="Resource" id="medal_1"]
+script = ExtResource("2_medal")
+display_name = "Plata"
+points = 25
+icon = SubResource("icon_1")
+
+[sub_resource type="AtlasTexture" id="icon_2"]
+atlas = ExtResource("3_icons")
+region = Rect2(48, 0, 24, 28)
+
+[sub_resource type="Resource" id="medal_2"]
+script = ExtResource("2_medal")
+display_name = "Oro"
+points = 50
+icon = SubResource("icon_2")
+
+[resource]
+script = ExtResource("1_config")
+medals = Array[ExtResource("2_medal")]([SubResource("medal_0"), SubResource("medal_1"), SubResource("medal_2")])

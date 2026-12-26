@@ -1,0 +1,77 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/skin_selector.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/sound_button.gd" id="btn"]
+
+[node name="SkinSelector" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(248, 0)
+layout_mode = 2
+
+[node name="Column" type="VBoxContainer" parent="Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/Panel/Column"]
+layout_mode = 2
+text = "Coquitos"
+horizontal_alignment = 1
+
+[node name="Preview" type="TextureRect" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Row" type="HBoxContainer" parent="Center/Panel/Column"]
+layout_mode = 2
+alignment = 1
+
+[node name="PreviousButton" type="Button" parent="Center/Panel/Column/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+text = "<"
+script = ExtResource("btn")
+
+[node name="NameLabel" type="Label" parent="Center/Panel/Column/Row"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+custom_minimum_size = Vector2(144, 0)
+
+[node name="NextButton" type="Button" parent="Center/Panel/Column/Row"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+text = ">"
+script = ExtResource("btn")
+
+[node name="StatusLabel" type="Label" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SoftSmallLabel"
+horizontal_alignment = 1
+
+[node name="DoneButton" type="Button" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(176, 32)
+layout_mode = 2
+text = "Listo"
+script = ExtResource("btn")

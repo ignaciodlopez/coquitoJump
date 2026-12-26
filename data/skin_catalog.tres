@@ -1,0 +1,42 @@
+[gd_resource type="Resource" script_class="SkinCatalog" format=3]
+
+[ext_resource type="Script" path="res://scripts/data/skin_catalog.gd" id="1_catalog"]
+[ext_resource type="Script" path="res://scripts/data/skin_data.gd" id="2_skin"]
+[ext_resource type="Texture2D" path="res://assets/sprites/cat_0.png" id="3_cat"]
+[ext_resource type="Texture2D" path="res://assets/sprites/cat_1.png" id="4_cat"]
+[ext_resource type="Texture2D" path="res://assets/sprites/cat_2.png" id="5_cat"]
+[ext_resource type="Texture2D" path="res://assets/sprites/cat_3.png" id="6_cat"]
+[ext_resource type="Texture2D" path="res://assets/sprites/cat_4.png" id="7_cat"]
+
+[sub_resource type="Resource" id="skin_0"]
+script = ExtResource("2_skin")
+display_name = "Clásico"
+sheet = ExtResource("3_cat")
+
+[sub_resource type="Resource" id="skin_1"]
+script = ExtResource("2_skin")
+display_name = "Ojos verdes"
+cost = 25
+sheet = ExtResource("4_cat")
+
+[sub_resource type="Resource" id="skin_2"]
+script = ExtResource("2_skin")
+display_name = "Bufanda"
+cost = 75
+sheet = ExtResource("5_cat")
+
+[sub_resource type="Resource" id="skin_3"]
+script = ExtResource("2_skin")
+display_name = "Sombrero"
+cost = 150
+sheet = ExtResource("6_cat")
+
+[sub_resource type="Resource" id="skin_4"]
+script = ExtResource("2_skin")
+display_name = "Rey"
+cost = 300
+sheet = ExtResource("7_cat")
+
+[resource]
+script = ExtResource("1_catalog")
+skins = Array[ExtResource("2_skin")]([SubResource("skin_0"), SubResource("skin_1"), SubResource("skin_2"), SubResource("skin_3"), SubResource("skin_4")])

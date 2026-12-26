@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/cat.gd" id="1_cat"]
+[ext_resource type="Texture2D" path="res://assets/sprites/cat_0.png" id="2_tex"]
+[ext_resource type="Resource" path="res://data/game_config.tres" id="3_config"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cat"]
+radius = 9.0
+
+[node name="Cat" type="Area2D"]
+collision_mask = 6
+monitorable = false
+script = ExtResource("1_cat")
+config = ExtResource("3_config")
+
+[node name="Hitbox" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_cat")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_tex")
+offset = Vector2(0, -2)
+hframes = 5

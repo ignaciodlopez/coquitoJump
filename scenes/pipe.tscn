@@ -1,0 +1,24 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/pipe.gd" id="1_pipe"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+resource_local_to_scene = true
+
+[node name="Pipe" type="Area2D" groups=["hazard"]]
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_pipe")
+
+[node name="Body" type="TextureRect" parent="."]
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 1
+
+[node name="Cap" type="TextureRect" parent="."]
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+shape = SubResource("shape")

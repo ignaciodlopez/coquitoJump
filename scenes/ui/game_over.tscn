@@ -1,0 +1,79 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/game_over.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/sound_button.gd" id="btn"]
+
+[node name="GameOver" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+script = ExtResource("1")
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Center"]
+custom_minimum_size = Vector2(232, 0)
+layout_mode = 2
+
+[node name="Column" type="VBoxContainer" parent="Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/Panel/Column"]
+layout_mode = 2
+text = "Fin del vuelo"
+horizontal_alignment = 1
+
+[node name="ScoreLabel" type="Label" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"BigLabel"
+horizontal_alignment = 1
+
+[node name="RecordLabel" type="Label" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"GoldLabel"
+horizontal_alignment = 1
+
+[node name="MedalIcon" type="TextureRect" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 56)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MedalLabel" type="Label" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"SoftSmallLabel"
+horizontal_alignment = 1
+
+[node name="UnlockLabel" type="Label" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"GoldSmallLabel"
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(176, 32)
+layout_mode = 2
+text = "Reintentar"
+script = ExtResource("btn")
+
+[node name="MenuButton" type="Button" parent="Center/Panel/Column"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(176, 32)
+layout_mode = 2
+text = "Menú"
+script = ExtResource("btn")
